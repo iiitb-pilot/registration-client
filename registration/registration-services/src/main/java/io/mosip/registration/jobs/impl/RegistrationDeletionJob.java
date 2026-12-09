@@ -74,6 +74,8 @@ public class RegistrationDeletionJob extends BaseJob {
 				this.responseDTO = packetStatusService.deleteRegistrationPackets();
 
 			}
+			//adding below line for generating new image
+			System.out.println("");
 
 			syncTransactionUpdate(responseDTO, triggerPoint, jobId, Timestamp.valueOf(DateUtils.getUTCCurrentDateTime()));
 
